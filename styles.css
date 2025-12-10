@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 10px;
+}
+h2 {
+  text-align: center;
+}
+label {
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+button:hover {
+  background: #0056b3;
+}
+.result {
+  margin-top: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+.formula {
+  background: #fff8dc;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 10px 0;
+  font-family: "Courier New", monospace;
+}

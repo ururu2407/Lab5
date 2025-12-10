@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Обчислення інтегралів</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h2>Чисельне обчислення визначених інтегралів</h2>
+
+    <label>Функція f(x):</label>
+    <input id="func" value="1 / Math.sqrt(x*x + 2)" />
+
+    <label>Ліва межа інтегрування (a):</label>
+    <input id="a" type="number" step="0.01" value="0.5" />
+
+    <label>Права межа інтегрування (b):</label>
+    <input id="b" type="number" step="0.01" value="1.3" />
+
+    <label>Порядок похибки (метод лівих прямокутників):</label>
+    <input id="eps1" type="number" step="0.000001" value="0.0001" />
+
+    <label>Оцінка похибки (метод трапецій):</label>
+    <input id="eps2" type="number" step="0.000001" value="0.01" />
+
+    <button onclick="calculate()">Обчислити</button>
+
+    <div id="output" class="result"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
